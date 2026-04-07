@@ -5,3 +5,6 @@ A backend-only Inventory Management System
 - `/middleware`: Validation and Error Handling logic.
 - `/model`: In-memory array data store.
 - `index.js`: Main server entry point.
+
+
+https://inventory-management-rho-lac.vercel.app/
